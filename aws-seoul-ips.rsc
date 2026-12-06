@@ -1,5 +1,5 @@
 # AWS ap-northeast-2 IP Ranges
-# Generated: 2026-11-29 00:14:10
+# Generated: 2026-12-06 00:13:34
 /ip firewall address-list remove [find list=aws-ap-northeast-2]
 
 /ip firewall address-list add list=aws-ap-northeast-2 address=1.178.91.0/24 comment="AWS Seoul"
@@ -117,6 +117,7 @@
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.4.15.240/29 comment="AWS Seoul"
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.4.15.248/29 comment="AWS Seoul"
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.43.0.0/18 comment="AWS Seoul"
+/ip firewall address-list add list=aws-ap-northeast-2 address=3.43.10.128/25 comment="AWS Seoul"
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.5.140.0/22 comment="AWS Seoul"
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.5.144.0/23 comment="AWS Seoul"
 /ip firewall address-list add list=aws-ap-northeast-2 address=3.5.184.0/21 comment="AWS Seoul"
